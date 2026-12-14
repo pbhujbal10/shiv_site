@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.shivsol.com/sitemap.xml
+Sitemap: https://shivsol.com/sitemap.xml
